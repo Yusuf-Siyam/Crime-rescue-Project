@@ -153,12 +153,12 @@ const CrimeAlerts = () => {
         console.log(`Report ID: ${report.id} has no reporter_address`);
         return false;
       }
-
+      
       const isMatch = report.reporter_address === userAddress;
       console.log(
         `Report ID: ${report.id}, Location: ${report.location}, Reporter address: "${report.reporter_address}", Match with "${userAddress}": ${isMatch}`
       );
-      return isMatch;
+      return isMatch && report.reporter_id !== user.id;
     });
 
     // Then filter by expiration time - only show reports that haven't expired yet
