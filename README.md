@@ -25,4 +25,7 @@ A real-time crime reporting and validation platform connecting citizens and poli
 1. **Clone repo**  
    ```bash
    git clone https://github.com/yourusername/Crime-Rescue-Team.git
-   cd Crime-Rescue-Team
+   cd Crime-Rescue-Team  ok
+
+   
+
